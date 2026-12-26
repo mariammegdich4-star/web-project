@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz : les bases du Web | Mariem Megdich</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <header><a class="logo" href="index.html">Mariem Megdich</a>
+    <button type="button" id="theme" class="outil" aria-label="Changer le thème">☾ Sombre</button>
+    <button type="button" id="menu" class="outil" aria-expanded="false">☰ Menu</button>
+  <nav aria-label="Menu principal">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="competences.html">Compétences</a></li>
+      <li><a href="experiences.html">Expériences</a></li>
+      <li><a href="evenements.html">Engagements</a></li>
+      <li><a href="projets.html">Matières et projets</a></li>
+      <li><a href="passions.html">Passions</a></li>
+      <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+      <li><a href="temoignage.html">IIT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav></header>
+  <main>
+    <h1>Quiz : les bases du Web</h1>
+    <form id="quiz"><progress id="progression" max="10" value="0" aria-label="Progression"></progress><p id="compteur">0 / 10 réponses</p>
+<fieldset data-correct="0"><legend>1. Que signifie HTML ?</legend><label><input type="radio" name="q0" value="0" required> HyperText Markup Language</label><label><input type="radio" name="q0" value="1" required> HighText Machine Language</label><label><input type="radio" name="q0" value="2" required> Hyper Tool Multi Language</label></fieldset>
+<fieldset data-correct="1"><legend>2. Quelle balise crée un lien ?</legend><label><input type="radio" name="q1" value="0" required> link</label><label><input type="radio" name="q1" value="1" required> a</label><label><input type="radio" name="q1" value="2" required> href</label></fieldset>
+<fieldset data-correct="0"><legend>3. Quelle balise contient le menu ?</legend><label><input type="radio" name="q2" value="0" required> nav</label><label><input type="radio" name="q2" value="1" required> menu-bar</label><label><input type="radio" name="q2" value="2" required> aside</label></fieldset>
+<fieldset data-correct="1"><legend>4. Que signifie CSS ?</legend><label><input type="radio" name="q3" value="0" required> Creative Style System</label><label><input type="radio" name="q3" value="1" required> Cascading Style Sheets</label><label><input type="radio" name="q3" value="2" required> Computer Style Sheets</label></fieldset>
+<fieldset data-correct="2"><legend>5. Quelle propriété change la couleur du texte ?</legend><label><input type="radio" name="q4" value="0" required> font-color</label><label><input type="radio" name="q4" value="1" required> text-style</label><label><input type="radio" name="q4" value="2" required> color</label></fieldset>
+<fieldset data-correct="0"><legend>6. Quelle balise affiche une image ?</legend><label><input type="radio" name="q5" value="0" required> img</label><label><input type="radio" name="q5" value="1" required> picture-src</label><label><input type="radio" name="q5" value="2" required> photo</label></fieldset>
+<fieldset data-correct="1"><legend>7. Quel sélecteur CSS vise une classe ?</legend><label><input type="radio" name="q6" value="0" required> #nom</label><label><input type="radio" name="q6" value="1" required> .nom</label><label><input type="radio" name="q6" value="2" required> *nom</label></fieldset>
+<fieldset data-correct="0"><legend>8. Comment déclarer une constante en JavaScript ?</legend><label><input type="radio" name="q7" value="0" required> const</label><label><input type="radio" name="q7" value="1" required> static</label><label><input type="radio" name="q7" value="2" required> fixed</label></fieldset>
+<fieldset data-correct="2"><legend>9. Quelle balise crée une liste numérotée ?</legend><label><input type="radio" name="q8" value="0" required> ul</label><label><input type="radio" name="q8" value="1" required> li</label><label><input type="radio" name="q8" value="2" required> ol</label></fieldset>
+<fieldset data-correct="1"><legend>10. Quel événement réagit à un clic ?</legend><label><input type="radio" name="q9" value="0" required> onpress</label><label><input type="radio" name="q9" value="1" required> onclick</label><label><input type="radio" name="q9" value="2" required> ontouchkey</label></fieldset>
+<p id="erreur" class="message-erreur" role="alert"></p><button type="button" id="valider">Valider mes réponses</button> <button type="reset">Recommencer</button></form><section id="resultat" aria-live="polite"></section>
+  </main>
+  <footer><a href="https://mail.google.com/mail/?view=cm&fs=1&to=mariammegdich4@gmail.com" target="_blank" rel="noopener">mariammegdich4@gmail.com</a> · <a href="https://github.com/mariammegdich4-star" target="_blank" rel="noopener">GitHub</a></footer>
+  <script src="js/quiz.js"></script>
+  <button type="button" id="haut" aria-label="Retour en haut" hidden>↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
